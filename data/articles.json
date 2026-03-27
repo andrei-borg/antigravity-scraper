@@ -1,0 +1,82 @@
+{
+  "fetched_at": "2026-03-27T10:52:45.042867+00:00",
+  "articles": [
+    {
+      "id": "2a53370d6b92a4400128ee06c1ec725887135e486a8d5b3de2a24e371d986eec",
+      "source": "The Rundown AI",
+      "source_icon": "⚡",
+      "title": "Meta's new open-source brain AI",
+      "summary": "PLUS: Use Perplexity Computer as a personal shopper",
+      "url": "https://therundown.ai/p/meta-new-open-source-brain-ai",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/349d19d5-e642-48af-8895-f0a8e84714ad/tribe2.jpg",
+      "published_at": "2026-03-27T10:52:45.042232+00:00",
+      "tags": []
+    },
+    {
+      "id": "f7bb33b22149ad4361d7f7f9b88aba200e72bee82daddf8a70d19e70b6d63a40",
+      "source": "The Rundown AI",
+      "source_icon": "⚡",
+      "title": "How 81K people really feel about AI",
+      "summary": "PLUS: Use Replit’s Tasks feature to improve your site faster",
+      "url": "https://therundown.ai/p/how-81k-people-really-feel-about-ai",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/656748cf-457a-49da-8d63-08db8dc450ad/anthropicsurvey.jpg",
+      "published_at": "2026-03-26T21:45:40.407307+00:00",
+      "tags": []
+    },
+    {
+      "id": "107bbf995c5a45db1c1f5e2f594b9befec28c90890d45b72f153c0898a3dad2c",
+      "source": "The Rundown AI",
+      "source_icon": "⚡",
+      "title": "Elon Musk's 'Terafab' AI chip factory",
+      "summary": "PLUS: Use Google Stitch to redesign your entire website",
+      "url": "https://therundown.ai/p/elon-musk-terafab-ai-chip-factory",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/4b9f8d0b-02ac-4ae1-920c-7910959b0e5f/terafab.jpg",
+      "published_at": "2026-03-26T21:45:40.407253+00:00",
+      "tags": []
+    },
+    {
+      "id": "8d5e9824e10f7c58ef78cd08987b90cc3e776482df3462ed2db8349080a75819",
+      "source": "The Rundown AI",
+      "source_icon": "⚡",
+      "title": "Anthropic's Claude gets remote control",
+      "summary": "PLUS: Free up space on your computer with Claude",
+      "url": "https://therundown.ai/p/anthropic-claude-gets-remote-control",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/3942e7ca-95bf-4fbe-8fe1-483c3df06fed/claudecomputeruse.jpg",
+      "published_at": "2026-03-26T21:45:40.407200+00:00",
+      "tags": []
+    },
+    {
+      "id": "34f848d12ea5ddd560c7899eb83843450d622a0b8ba9700d695e55bff38e9881",
+      "source": "The Rundown AI",
+      "source_icon": "⚡",
+      "title": "OpenAI's Sora gets the axe",
+      "summary": "PLUS: Let Claude use your computer remotely with Dispatch",
+      "url": "https://therundown.ai/p/openai-sora-gets-the-axe",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/dad47cc7-8a57-4e6c-b36b-f88885e1a8c1/sorax.jpg",
+      "published_at": "2026-03-26T21:45:40.407136+00:00",
+      "tags": []
+    },
+    {
+      "id": "044643394417a25caa961611c54367c0509d32ce8de7bbbc5da9e7355eab5590",
+      "source": "The Rundown AI",
+      "source_icon": "⚡",
+      "title": "ARC-AGI-3 resets frontier AI scoreboard",
+      "summary": "PLUS: Create branded reaction GIFs for your company Slack",
+      "url": "https://therundown.ai/p/arc-agi-3-resets-frontier-ai-scoreboard",
+      "image_url": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,onerror=redirect/uploads/asset/file/d48bc2de-9d6a-428e-bc02-a0e6c1f6164b/arcagi3.jpg",
+      "published_at": "2026-03-26T21:45:40.407046+00:00",
+      "tags": []
+    },
+    {
+      "id": "89bfac01ca95cdd6ac428582f19ed753d6329877a71bce8d7b6cc133a3b38c7c",
+      "source": "Ben's Bites",
+      "source_icon": "🤖",
+      "title": "A peek inside CLI tools",
+      "summary": "No more funny videos at OpenAI",
+      "url": "https://www.bensbites.com/p/a-peek-inside-cli-tools",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/0a62d663-92de-4ada-aa93-27c0f889c0dc_1024x572.png",
+      "published_at": "2026-03-26T14:03:22+00:00",
+      "tags": []
+    }
+  ]
+}
